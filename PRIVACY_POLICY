@@ -1,0 +1,60 @@
+Privacy Policy
+
+Last updated: December 11, 2025
+Introduction
+
+"Where is the Snus?" ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.
+Information We Collect
+Location Data
+
+The app requests access to your device's location to:
+
+    Show your position on the map
+    Find nearby shops that sell snus
+    Calculate distance and directions to shops
+
+Your location data is processed locally on your device and is not transmitted to or stored on any external servers owned by us.
+Favorites
+
+When you mark shops as favorites, this information is stored locally on your device using Android's SharedPreferences. This data never leaves your device.
+Third-Party Services
+
+The app uses the following third-party services:
+
+    OpenStreetMap - For map tiles and display. Their privacy policy: OpenStreetMap Privacy Policy
+    Overpass API - To fetch shop data from OpenStreetMap database
+    OSRM (Open Source Routing Machine) - For calculating walking and driving routes
+    Google Play Services - For location services
+
+These services may collect anonymous usage data according to their own privacy policies.
+Data Storage
+
+All user preferences and favorites are stored locally on your device. We do not operate any servers that collect or store your personal data.
+Data Sharing
+
+We do not sell, trade, or otherwise transfer your personal information to third parties. Your location is only used in real-time to provide app functionality and is not stored or shared.
+Children's Privacy
+
+This app is intended for users of legal age to purchase tobacco/snus products in their jurisdiction. We do not knowingly collect information from children.
+Security
+
+Since all data is stored locally on your device, the security of your data depends on your device's security measures. We recommend using device encryption and a secure lock screen.
+Your Rights
+
+You can:
+
+    Deny location permissions (the app will have limited functionality)
+    Clear app data to remove all favorites
+    Uninstall the app to remove all associated data
+
+Changes to This Policy
+
+We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy in the app and updating the "Last updated" date.
+Contact Us
+
+If you have any questions about this Privacy Policy, please contact us at:
+
+Email: kimmosoderblom@gmail.com
+Consent
+
+By using the "Where is the Snus?" app, you consent to this Privacy Policy.
